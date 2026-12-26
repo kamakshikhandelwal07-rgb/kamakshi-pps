@@ -8,12 +8,19 @@ Welcome to my PPS Self-Learning Activity Repository. This repository contains my
 👨‍🎓 Student Details
 
 Name: Kamakshi Pawan khandelwal 
+
 Roll Number: 120
+
 Branch: Computer Science and Engineering (AIML)
+
 Division: F
+
 College: D. Y. Patil College of Engineering and Technology, Kolhapur
+
 Academic Year: 2026–2027
+
 GitHub :https://github.com/kamakshikhandelwal07-rgb/kamakshi-pps
+
 🎯 Objectives
 
 The main objectives of this self-learning activity are:
